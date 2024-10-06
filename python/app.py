@@ -3,6 +3,8 @@ import subprocess
 import time
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 process = None  # Variable global para almacenar el proceso del mouse virtual
